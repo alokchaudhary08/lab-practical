@@ -1,0 +1,142 @@
+using System;
+
+namespace dialer
+{
+class program{
+     public static void main(int input ){
+	int input =Console.ReadLine();
+	if(input=="1"){
+	Console.WriteLine();
+}
+if(input == "2"){
+Console.WriteLine("a");
+}
+
+if(input == "22"){
+Console.WriteLine("b");
+}
+
+
+if(input == "222"){
+Console.WriteLine("c");
+}
+
+
+
+if(input == "3"){
+Console.WriteLine("d");
+}
+
+if(input == "33"){
+Console.WriteLine("e");
+}
+
+
+if(input == "333"){
+Console.WriteLine("f");
+}
+
+
+if(input == "4"){
+Console.WriteLine("g");
+}
+
+if(input == "44"){
+Console.WriteLine("h");
+}
+
+
+if(input == "444"){
+Console.WriteLine("i");
+}
+
+
+if(input == "5"){
+Console.WriteLine("j");
+}
+
+if(input == "55"){
+Console.WriteLine("k");
+}
+
+
+if(input == "555"){
+Console.WriteLine("l");
+}
+
+
+
+if(input == "6"){
+Console.WriteLine("m");
+}
+
+if(input == "66"){
+Console.WriteLine("n");
+}
+
+
+if(input == "666"){
+Console.WriteLine("o");
+}
+
+
+if(input == "6666"){
+Console.WriteLine("p");
+}
+
+if(input == "7"){
+Console.WriteLine("q");
+}
+
+
+if(input == "77"){
+Console.WriteLine("r");
+}
+if(input == "777"){
+Console.WriteLine("s");
+}
+
+if(input == "7777"){
+Console.WriteLine("t");
+}
+
+
+if(input == "8"){
+Console.WriteLine("u");
+}
+
+if(input == "88"){
+Console.WriteLine("v");
+}
+
+
+if(input == "888"){
+Console.WriteLine("w");
+}
+
+
+
+if(input == ""){
+Console.WriteLine("x");
+}
+
+if(input == "99"){
+Console.WriteLine("y");
+}
+
+
+if(input == "999"){
+Console.WriteLine("z");
+}
+
+else{
+Console.WriteLine(" ")
+}
+
+
+
+
+}
+	
+}
+}
